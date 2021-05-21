@@ -14,7 +14,7 @@ Sites to automate are
 Requirements:
 * By passing site name as a parameter, linkedin or cypress, test specs from either site can be opened up or run directly via command line.
 
-## Level#1: Document your cypress project in git README.md
+## Level#1: Document your cypress project in git README.md file
 Requirements:
 * Specify pre-requisite in order to run cypress tests in your project
 * Specify recommended IDE if any
