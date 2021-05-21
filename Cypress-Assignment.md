@@ -127,7 +127,7 @@ Add the following three category of info in a final HTML report
 ***
 
 ## Level#9: shine your way
-Maybe it is not much challenge for you to accomplish above levels. You want to show us some more examples on how you mastered cypress. Feel free to do so. Just include that in README.md file in your repo.
+Maybe it is not much challenge for you to accomplish above levels. You want to show us some more examples on how you mastered cypress. Feel free to do so. Just include that as extra info in README.md file in your repo.
 
 ***
 
