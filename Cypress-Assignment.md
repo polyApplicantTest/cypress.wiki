@@ -62,7 +62,7 @@ In this task, you will produce a test spec for to accept cookie consent for Link
 ## Level#4: Login and Logout tests 
 Requirements:
 In this task, you will produce a test spec for to login then logout https://www.linkedin.com/ via UI actions
-* You can a test accounts with username: **qa001.polystar@gmail.com** and password: **Test123!**
+* You can use an existing test accounts with username: **qa001.polystar@gmail.com** and password: **Test123!**
 * Two tests shall be in one spec. One is for login. The other is for logout
 * Think about what assertions you want to add in between test steps or at the end
 * Think about what the best practice is to identify a DOM element. Is it implemented in Linkedin pages?
