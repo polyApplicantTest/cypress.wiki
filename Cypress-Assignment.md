@@ -122,3 +122,13 @@ Add the following three category of info in a final HTML report
 * Text info: an example, Gherkin Syntax to describe the feature associated to the test.
 * Screenshots of failed test step
 * Recorded video 
+
+***
+
+## Level#9: shine your way
+Maybe it is not much challenge for you to accomplish above levels. You want to show us some more examples on how you mastered cypress. Feel free to do so. Just include that in README.md file in your repo.
+
+***
+
+# Questions or Feedbacks
+Don't hesitate to email yunlong.huang@polystar.com and jan.gustafsson@polystar.com so we can get back to you ASAP!!!
