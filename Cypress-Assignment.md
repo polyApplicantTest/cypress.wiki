@@ -14,8 +14,18 @@ Sites to automate are
 Requirements:
 * By passing site name as a parameter, linkedin or cypress, test specs from either site can be opened up or run directly via command line.
 
-## Level#1: Document the cypress project in git README.md
+## Level#1: Document your cypress project in git README.md
 Requirements:
 * Specify pre-requisite in order to run cypress tests in your project
 * Specify recommended IDE if any
 * Specify examples on how to run cypress test via CLI
+
+## Level#2: Manipulate cookies
+Requirements:
+In this tasks, you will produce a test spec for https://www.linkedin.com/
+* Go to Linkedin landing page
+* Find the language cookie which config the site in Swedish then update it to English instead
+* The outcome is after setting the cookie, with a page reload, we can find the site is in English
+
+Hints: Chrome Devtool can help you to find the cookie
+
