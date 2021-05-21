@@ -71,6 +71,7 @@ In this task, you will produce a test spec for to login then logout Linkedin via
 ## Level#5: automate two features on Linkedin site
 Requirements:
 In this tasks, you will produce a test spec with two tests. One for each feature.
+
 Feature #1 - I as a linkedin user, after login, can search jobs on page https://www.linkedin.com/jobs/ so that I can find relevant job ads.
 * Pick your own keywords
 * You decide what assertions are good enough
