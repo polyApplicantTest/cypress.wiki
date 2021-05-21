@@ -26,7 +26,7 @@ Requirements:
 
 ## Level#1: Document your cypress project in git README.md file
 Requirements:
-* Specify pre-requisite in order to run cypress tests in your project
+* Specify pre-requisite if any
 * Specify how to install dependencies 
 * Specify recommended IDE if any
 * Specify examples on how to run cypress test via CLI
