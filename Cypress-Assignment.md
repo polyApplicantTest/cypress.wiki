@@ -19,28 +19,53 @@ Sites to automate are
 ***
 
 ## Level#0: Setup a Cyperss multi-site test framework
+In this task, you will setup a cypress test framework from scratch
 Requirements:
-* By passing site name as a parameter, linkedin or cypress, test specs from either site can be opened up or run directly via command line.
+* It should support testing multiple sites
+* By passing site name as parameter, linkedin or cypress, test specs from either site can be opened up or run directly via command line.
 
 ***
 
-## Level#1: Document your cypress project in git README.md file
+## Level#1: Document your cypress project in README.md file
+In this task, the main goal for anyone who can download your repo shall be able to use it by reading up info from README.md file
 Requirements:
 * Specify pre-requisite if any
 * Specify how to install dependencies 
 * Specify recommended IDE if any
-* Specify examples on how to run cypress test via CLI
+* Specify examples on how to open / run cypress tests via CLI
 
 ***
 
 ## Level#2: Manipulate cookies
 Requirements:
-In this tasks, you will produce a test spec for https://www.linkedin.com/
+In this task, you will produce a test spec for https://www.linkedin.com/
 * Go to Linkedin landing page
 * Find the language cookie which config the site
 * In case it is Swedish by default, set to English. 
 * Then the outcome after setting the cookie, with a page reload, the site is in English. 
 * Do vice versa if the language is English by default. No worries if your condition is different than ours. We will figure it out by your test script.
+* Assertion can be text context visible on any element on the landing page
 
 **Hints: Use Chrome DevTool to find out the cookie**
 
+***
+
+## Level#3: Use REST API for to facilitate test steps
+Requirements:
+In this task, you will produce a test spec for to accept cookie consent for Linkedin landing page https://www.linkedin.com. The cookie consent banner is show on top of the page initially. The button "accept cookies" is to be clicked in order for the banner to disappear. Instead of doing the click, there is a way to execute a REST API request to do the same.
+* Find the endpoint and experiment the request
+* Assertion can be that the banner disappears
+* Think about code reusability if this code block will be executed repetitively in the future. What would you do?
+
+***
+
+## Level#4: Login and Logout tests 
+Requirements:
+In this task, you will produce a test spec for to login then logout Linkedin via UI actions
+* Two tests in the spec, one is for login only, the other is for logout
+* Think about what assertions you want to add in between test steps or at the end
+* Think about what the best practice is to identify a DOM element. Is it implemented in Linkedin pages.
+
+***
+
+## Level#5: Login and Logout tests
