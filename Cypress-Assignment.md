@@ -6,7 +6,7 @@ In this assignment, we want to find out if a candidate is capable of the followi
 * Generate HTML report with context info after test run
 
 The deliverable of this assignment is
-* a public project in GitHub
+* a public project under your own account in GitHub
 * video recordings of your test run from the project
 
 ***
@@ -27,6 +27,7 @@ Requirements:
 ## Level#1: Document your cypress project in git README.md file
 Requirements:
 * Specify pre-requisite in order to run cypress tests in your project
+* Specify how to install dependencies 
 * Specify recommended IDE if any
 * Specify examples on how to run cypress test via CLI
 
