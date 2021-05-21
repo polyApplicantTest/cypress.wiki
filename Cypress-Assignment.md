@@ -81,11 +81,44 @@ Feature #2 - I as a linkedin user, after login, can send private messages to one
 * Send two round of messages
 * You decide what assertions are good enough 
 
+Common requirements for both tests
+* Create a reusable login command for test preparation
+* Create a reusable logout command which is done via REST API request for test tear down
+
 ***
 
-## Level#5: automate two features on Linkedin site
+## Level#6: automate two features on Cypress site
 Requirements:
-In this tasks, you will produce a test spec with two tests. One for each feature.
+In this tasks, you will produce a test spec with several tests. One for feature #1 and multiple for feature #2.
 
-Feature #1 - I as a vistor to cypress landing page, can scroll section by section until I reach footer part on page https://www.cypress.io/features
-**Hints: The first section in DOM is with class name "TestRunnerGui-sc-1bdra1y-2"**
+Feature #1 - I as a vistor, can scroll section by section until I reach footer part on page https://www.cypress.io/features
+* Make assertions based on one key visible element of each section
+
+**Hints: The sections are under tag main. Footer section is outside of maiin.**
+
+Feature #2 - I as a visitor, can subscribe newsletters on page https://www.cypress.io/whats-new
+* We need to design multiple tests cases. One for a happy path test, several for negative ones with an invalid email input
+
+***
+
+## Level#7: generate a HTML report after run
+Requirements:
+In this tasks, your goal is to produce a HTML report after all tests are executed.
+* With only one command line, it shall take care of preparation prior to all test runs, execute test runs and generate final HTML report
+
+**Hints: find out what other report packages(dependencies)**
+**Hints: find out what cypress configurations are to set**
+**Hints: find out where you can chain command lines into one**
+
+***
+
+## Level#8: add additional test context into the HTML report
+
+**Note: this level will be dependent on the completion of level#7 tasks**
+
+Requirements:
+
+Add the following three category of info in a final HTML report
+* Text info: an example, Gherkin Syntax to describe the feature associated to the test.
+* Screenshots of failed test step
+* Recorded video 
