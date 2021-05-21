@@ -5,7 +5,7 @@ In this assignment, we want to find out if a candidate is capable of the followi
 * Follow best practices on structuring code and test design
 * Generate HTML report with context info after test run
 
-The deliverable of this assignment is
+The deliverables of this assignment are
 * a public project under your own account in GitHub
 * video recordings of your test run from the project
 
@@ -27,12 +27,12 @@ Requirements:
 ***
 
 ## Level#1: Document your cypress project in README.md file
-In this task, the main goal for anyone who can download your repo shall be able to use it by reading up info from README.md file
+In this task, the main goal for anyone who can download your repo shall be able to use it by reading up the info from README.md file
 Requirements:
 * Specify pre-requisite if any
 * Specify how to install dependencies 
 * Specify recommended IDE if any
-* Specify examples on how to open / run cypress tests via CLI
+* Specify examples on how to open / run cypress tests via command lines
 
 ***
 
@@ -53,13 +53,13 @@ In this task, you will produce a test spec for https://www.linkedin.com/
 ## Level#3: Use REST API for to facilitate test steps
 Requirements:
 In this task, you will produce a test spec for to accept cookie consent for Linkedin landing page https://www.linkedin.com. The cookie consent banner is show on top of the page initially. The button "accept cookies" is to be clicked in order for the banner to disappear. Instead of doing the click, there is a way to execute a REST API request to do the same.
-* Find the endpoint and experiment the request
-* Assertion can be that the banner disappears
+* Find the endpoint and execute the request in the test spec
+* Assertions can be that the banner disappears
 * Think about code reusability if this code block will be executed repetitively in the future. What would you do?
 
 ***
 
-## Level#4: Login and Logout tests 
+## Level#4: Automate login and Logout tests on Linkedin site
 Requirements:
 In this task, you will produce a test spec for to login then logout https://www.linkedin.com/ via UI actions
 * You can use an existing test accounts with username: **qa001.polystar@gmail.com** and password: **Test123!**
@@ -69,17 +69,17 @@ In this task, you will produce a test spec for to login then logout https://www.
 
 ***
 
-## Level#5: automate two features on Linkedin site
+## Level#5: Automate two features on Linkedin site
 Requirements:
 In this tasks, you will produce a test spec with two tests. One for each feature.
 
 Feature #1 - I as a linkedin user, after login, can search jobs on page https://www.linkedin.com/jobs/ so that I can find relevant job ads.
-* Pick your own keywords
+* Pick your own keywords which make sense
 * You decide what assertions are good enough
 
 Feature #2 - I as a linkedin user, after login, can send private messages to one of my connections on page https://www.linkedin.com/messaging/thread/new/
 * The connection name is "Tobias Karlsson" on top of the search list
-* Send two round of messages
+* Send two rounds of messages
 * You decide what assertions are good enough 
 
 Common requirements for both tests
@@ -88,34 +88,37 @@ Common requirements for both tests
 
 ***
 
-## Level#6: automate two features on Cypress site
+## Level#6: Automate two features on Cypress site
 Requirements:
 In this tasks, you will produce a test spec with several tests. One for feature #1 and multiple for feature #2.
 
-Feature #1 - I as a vistor, can scroll section by section until I reach footer part on page https://www.cypress.io/features
+Feature #1 - I as a vistor, can scroll section by section until reaching footer part on page https://www.cypress.io/features
+* Scroll the page from the top to the bottom footer section by section
 * Make assertions based on one key visible element of each section
 
-**Hints: The sections are under tag main. Footer section is outside of maiin.**
+**Hints: The sections are under tag "main" in HTML Doc. Footer section is on the same level as tag "maiin".**
 
 Feature #2 - I as a visitor, can subscribe newsletters on page https://www.cypress.io/whats-new
-* We need to design multiple tests cases. One for a happy path test, several for negative ones with an invalid email input
+* We need to design multiple tests cases. 
+* One for a happy path test. 
+* Several for negative ones with different cases of invalid email inputs
 
 ***
 
-## Level#7: generate a HTML report after run
+## Level#7: Generate a HTML report after test run of all specs
 Requirements:
 In this tasks, your goal is to produce a HTML report after all tests are executed.
 * With only one command line, it shall take care of preparation prior to all test runs, execute test runs and generate final HTML report
 
-**Hints: find out what other report packages(dependencies)**
-**Hints: find out what cypress configurations are to set**
-**Hints: find out where you can chain command lines into one**
+**Hints: Figure out what other report packages(dependencies) are needed**
+**Hints: Figure out what cypress configurations are to set**
+**Hints: Figure out where you can chain command lines into a single one**
 
 ***
 
-## Level#8: add additional test context into the HTML report
+## Level#8: Add additional test context info into the HTML report
 
-**Note: this level will be dependent on the completion of level#7 tasks**
+**Noted: This level will requires the completion of level#7 tasks**
 
 Requirements:
 
@@ -127,9 +130,9 @@ Add the following three category of info in a final HTML report
 ***
 
 ## Level#9: shine your way
-Maybe it is not much challenge for you to accomplish above levels. You want to show us some more examples on how you mastered cypress. Feel free to do so. Just include that as extra info in README.md file in your repo.
+Maybe it is not much challenge for you to accomplish above levels. You want to show us some more examples on how you mastered cypress. Feel free to do so. Just include them as extra in your repo.
 
 ***
 
 # Questions or Feedbacks
-Don't hesitate to email yunlong.huang@polystar.com and jan.gustafsson@polystar.com so we can get back to you ASAP!!!
+Don't hesitate to email yunlong.huang@polystar.com and jan.gustafsson@polystar.com and we will get back as soon as we can!!!
