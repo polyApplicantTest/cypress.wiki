@@ -12,7 +12,7 @@ Sites to automate are
 
 ## Level#0: Setup a Cyperss multi-site test framework
 Requirements:
-* By passing site name, linkedin or cypress, test specs from either site can be opened up or run directly via command line.
+* By passing site name as a parameter, linkedin or cypress, test specs from either site can be opened up or run directly via command line.
 
 ## Level#1: Document the cypress project in git README.md
 Requirements:
