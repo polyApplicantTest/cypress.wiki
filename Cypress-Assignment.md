@@ -24,8 +24,10 @@ Requirements:
 Requirements:
 In this tasks, you will produce a test spec for https://www.linkedin.com/
 * Go to Linkedin landing page
-* Find the language cookie which config the site in Swedish then update it to English instead
-* The outcome is after setting the cookie, with a page reload, we can find the site is in English
+* Find the language cookie which config the site
+* In case it is Swedish by default, set to English. 
+* Then the outcome after setting the cookie, with a page reload, the site is in English. 
+* Do vice versa if the language is English by default. No worries if your condition is different than ours. We will figure it out by your test script.
 
-Hints: Chrome Devtool can help you to find the cookie
+Hints: Use Chrome DevTool to find the cookie
 
