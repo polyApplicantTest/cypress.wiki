@@ -80,3 +80,12 @@ Feature #2 - I as a linkedin user, after login, can send private messages to one
 * The connection name is "Tobias Karlsson" on top of the search list
 * Send two round of messages
 * You decide what assertions are good enough 
+
+***
+
+## Level#5: automate two features on Linkedin site
+Requirements:
+In this tasks, you will produce a test spec with two tests. One for each feature.
+
+Feature #1 - I as a vistor to cypress landing page, can scroll section by section until I reach footer part on page https://www.cypress.io/features
+**Hints: The first section in DOM is with class name "TestRunnerGui-sc-1bdra1y-2"**
