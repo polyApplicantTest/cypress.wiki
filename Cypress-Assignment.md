@@ -59,7 +59,7 @@ In this task, you will produce a test spec for to accept cookie consent for Link
 
 ***
 
-## Level#4: Automate login and Logout tests on Linkedin site
+## Level#4: Automate login and logout tests on Linkedin site
 Requirements:
 In this task, you will produce a test spec for to login then logout https://www.linkedin.com/ via UI actions
 * You can use an existing test accounts with username: **qa001.polystar@gmail.com** and password: **Test123!**
@@ -123,13 +123,15 @@ In this tasks, your goal is to produce a HTML report after all tests are execute
 Requirements:
 
 Add the following three category of info in a final HTML report
-* Text info: an example, Gherkin Syntax to describe the feature associated to the test.
+* Text info: an example, use gherkin syntax to describe the feature associated to the test.
 * Screenshots of failed test step
-* Recorded video 
+* Recorded video
+
+**Noted: all three category of context info needs to be attached to each test result.**
 
 ***
 
-## Level#9: shine your way
+## Level#9: Shine your way
 Maybe it is not much challenge for you to accomplish above levels. You want to show us some more examples on how you mastered cypress. Feel free to do so. Just include them as extra in your repo.
 
 ***
