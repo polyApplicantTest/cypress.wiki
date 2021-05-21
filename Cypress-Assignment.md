@@ -6,8 +6,8 @@ In this assignment, we want to find out if a candidate is capable of the followi
 * Generate HTML report with context info after test run
 
 The deliverables of this assignment are
-* a public project under your own account in GitHub
-* video recordings of your test run from the project
+* A public project under your own account in GitHub
+* Video recordings of test run of all test specs from the project
 
 ***
 
