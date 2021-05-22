@@ -37,8 +37,9 @@ Requirements:
 ***
 
 ## Level#2: Manipulate cookies
-Requirements:
 In this task, you will produce a test spec for https://www.linkedin.com/
+
+Requirements:
 * Go to Linkedin landing page
 * Find the language cookie which config the site
 * In case it is Swedish by default, set to English. 
@@ -51,7 +52,6 @@ In this task, you will produce a test spec for https://www.linkedin.com/
 ***
 
 ## Level#3: Use REST API for to facilitate test steps
-Requirements:
 In this task, you will produce a test spec for to accept cookie consent for Linkedin landing page https://www.linkedin.com. The cookie consent banner is show on top of the page initially. The button "accept cookies" is to be clicked in order for the banner to disappear. Instead of doing the click, there is a way to execute a REST API request to do the same.
 * Find the endpoint and execute the request in the test spec
 * Assertions can be that the banner disappears
@@ -60,7 +60,6 @@ In this task, you will produce a test spec for to accept cookie consent for Link
 ***
 
 ## Level#4: Automate login and logout tests on Linkedin site
-Requirements:
 In this task, you will produce a test spec for to login then logout https://www.linkedin.com/ via UI actions
 * You can use an existing test accounts with username: **qa001.polystar@gmail.com** and password: **Test123!**
 * Two tests shall be in one spec. One is for login. The other is for logout
@@ -70,8 +69,7 @@ In this task, you will produce a test spec for to login then logout https://www.
 ***
 
 ## Level#5: Automate two features on Linkedin site
-Requirements:
-In this tasks, you will produce a test spec with two tests. One for each feature.
+In this task, you will produce a test spec with two tests. One for each feature.
 
 Feature #1 - I as a linkedin user, after login, can search jobs on page https://www.linkedin.com/jobs/ so that I can find relevant job ads.
 * Pick your own keywords which make sense
@@ -89,8 +87,7 @@ Common requirements for both tests
 ***
 
 ## Level#6: Automate two features on Cypress site
-Requirements:
-In this tasks, you will produce a test spec with several tests. One for feature #1 and multiple for feature #2.
+In this task, you will produce a test spec with several tests. One for feature #1 and multiple for feature #2.
 
 Feature #1 - I as a vistor, can scroll section by section until reaching footer part on page https://www.cypress.io/features
 * Scroll the page from the top to the bottom footer section by section
@@ -106,8 +103,7 @@ Feature #2 - I as a visitor, can subscribe newsletters on page https://www.cypre
 ***
 
 ## Level#7: Generate a HTML report after test run of all specs
-Requirements:
-In this tasks, your goal is to produce a HTML report after all tests are executed.
+In this task, your goal is to produce a HTML report after all tests are executed.
 * With only one command line, it shall take care of preparation prior to all test runs, execute test runs and generate final HTML report
 
 **Hints: Figure out what other report packages(dependencies) are needed**
@@ -120,14 +116,12 @@ In this tasks, your goal is to produce a HTML report after all tests are execute
 
 **Noted: This level will requires the completion of level#7 tasks**
 
-Requirements:
-
-Add the following three category of info in a final HTML report
+In this task, you will add the following three categories of info in a final HTML report
 * Text info: an example, use gherkin syntax to describe the feature associated to the test.
 * Screenshots of failed test step
-* Recorded video
+* Recorded videos
 
-**Noted: all three category of context info needs to be attached to each test result.**
+**Noted: all three categories of context info needs to be attached to each test result.**
 
 ***
 
