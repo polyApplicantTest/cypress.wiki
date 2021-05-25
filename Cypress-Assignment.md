@@ -18,7 +18,7 @@ Sites to automate are
 
 ***
 
-## Level#0: Setup a Cyperss multi-site test framework
+## Level#0: Setup a Cypress multi-site test framework
 In this task, you will setup a cypress test framework from scratch
 Requirements:
 * It should support testing multiple sites
