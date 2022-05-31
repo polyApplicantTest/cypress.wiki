@@ -93,7 +93,7 @@ Feature #1 - I as a vistor, can scroll section by section until reaching footer 
 * Scroll the page from the top to the bottom footer section by section
 * Make assertions based on one key visible element of each section
 
-**Hints: The sections are under tag "main" in HTML Doc. Footer section is on the same level as tag "maiin".**
+**Hints: The sections are under tag "main" in HTML Doc. Footer section is on the same level as tag "main".**
 
 Feature #2 - I as a visitor, can subscribe newsletters on page https://www.cypress.io/whats-new
 * We need to design multiple tests cases. 
