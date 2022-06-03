@@ -89,7 +89,7 @@ Common requirements for both tests
 ## Level#6: Automate two features on Cypress site
 In this task, you will produce a test spec with several tests. One for feature #1 and multiple for feature #2.
 
-Feature #1 - I as a vistor, can scroll section by section until reaching footer part on page https://www.cypress.io/features
+Feature #1 - I as a visitor, can scroll section by section until reaching footer part on page https://www.cypress.io/features
 * Scroll the page from the top to the bottom footer section by section
 * Make assertions based on one key visible element of each section
 
@@ -131,4 +131,4 @@ Maybe it is not much challenge for you to accomplish above levels. You want to s
 ***
 
 # Questions or Feedbacks
-Don't hesitate to email yunlong.huang@polystar.com and jan.gustafsson@polystar.com and we will get back as soon as we can!!!
+Don't hesitate to email jan.gustafsson@polystar.com and I will get back as soon as I can!!!
