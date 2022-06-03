@@ -7,7 +7,7 @@ In this assignment, we want to find out if a candidate is capable of the followi
 
 The deliverables of this assignment are
 * A public project under your own account in GitHub
-* Video recordings of test run of all test specs from the project
+* Video recordings of test run of all test specs that you have completed from the project
 
 ***
 
@@ -64,11 +64,11 @@ In this task, you will produce a test spec for to login then logout https://www.
 * You can use an existing test accounts with username: **qa001.polystar@gmail.com** and password: **Test123!**
 * Two tests shall be in one spec. One is for login. The other is for logout
 * Think about what assertions you want to add in between test steps or at the end
-* Think about what the best practice is to identify a DOM element. Is it implemented in Linkedin pages?
+* Think about what the best practice is to identify a DOM element. Is it implemented in LinkedIn pages?
 
 ***
 
-## Level#5: Automate two features on Linkedin site
+## Level#5: Automate two features on LinkedIn site
 In this task, you will produce a test spec with two tests. One for each feature.
 
 Feature #1 - I as a linkedin user, after login, can search jobs on page https://www.linkedin.com/jobs/ so that I can find relevant job ads.
