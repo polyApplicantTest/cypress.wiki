@@ -107,7 +107,9 @@ In this task, your goal is to produce a HTML report after all tests are executed
 * With only one command line, it shall take care of preparation prior to all test runs, execute test runs and generate final HTML report
 
 **Hints: Figure out what other report packages(dependencies) are needed**
+
 **Hints: Figure out what cypress configurations are to set**
+
 **Hints: Figure out where you can chain command lines into a single one**
 
 ***
