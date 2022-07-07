@@ -9,6 +9,8 @@ The deliverables of this assignment are
 * A public project under your own account in GitHub
 * Video recordings of test run of all test specs that you have completed from the project
 
+You can choose which levels below you decide to implement. Some levels depend on completing another level.
+
 ***
 
 # Game On!
@@ -65,6 +67,7 @@ In this task, you will produce a test spec for to login then logout https://www.
 * Two tests shall be in one spec. One is for login. The other is for logout
 * Think about what assertions you want to add in between test steps or at the end
 * Think about what the best practice is to identify a DOM element. Is it implemented in LinkedIn pages?
+* Security aspects? Should password be stored in repository?
 
 ***
 
@@ -128,7 +131,7 @@ In this task, you will add the following three categories of info in a final HTM
 ***
 
 ## Level#9: Shine your way
-Maybe it is not much challenge for you to accomplish above levels. You want to show us some more examples on how you mastered cypress. Feel free to do so. Just include them as extra in your repo.
+Maybe it is not much challenge for you to accomplish above levels :-). You want to show us some more examples on how you mastered cypress. Feel free to do so. Just include them as extra in your repo.
 
 ***
 
