@@ -1,7 +1,7 @@
 # Welcome!
-In this assignment, we want to find out if a candidate is capable of the following aspects when it comes to cypress.
+In this assignment, you will work with the following aspects when it comes to Cypress.
 * Be able to set up a Cypress multi-site test framework from scratch
-* Know how to use Cypress-APIs + some of the key features
+* Know-how to use Cypress-APIs + some of the key features
 * Follow best practices on structuring code and test design
 * Generate HTML report with context info after test run
 
